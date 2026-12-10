@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://setchatkaglaza.github.io/takt-dance/sitemap.xml
